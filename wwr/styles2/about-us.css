@@ -57,7 +57,7 @@ header nav {
 header nav a {
     color: var(--text-light);
     text-decoration: none;
-    font-family: var(--heading-font);
+    font-family: var(--heading-font-primary);
     font-weight: 600;
     padding: 0.5rem 1rem;
     border-radius: 4px;

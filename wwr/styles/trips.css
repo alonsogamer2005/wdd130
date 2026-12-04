@@ -1,0 +1,242 @@
+/* ==========================
+    trips.css
+    ==========================
+    Styles for the Trips page of the website.
+   ========================== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+header {
+    background-color: #0f172a;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+header img {
+    width: 80px;
+    height: auto;
+}
+
+header nav a {
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-left: 1.5rem;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #38bdf8;
+}
+
+footer {
+    background-color: #0f172a;
+    color: #fff;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.socialmedia {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.socialmedia img {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: transform 0.3s ease;
+}
+
+.socialmedia img:hover {
+    transform: scale(1.1);
+}
+
+/* 1. Hero Section for Trips */
+.trips-hero {
+    background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), url('../images/hero.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 4rem 1rem;
+    margin-bottom: 3rem;
+}
+
+.trips-hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    color: #38bdf8;
+}
+
+.trips-hero p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto;
+    color: #e2e8f0;
+}
+
+/* 2. CTA Section for Trips */
+.cta-section {
+    background: linear-gradient(135deg, #0284c7, #0369a1);
+    color: #fff;
+    text-align: center;
+    padding: 2.5rem 1rem;
+    margin: 3rem auto;
+    max-width: 900px;
+    border-radius: 12px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.cta-section h2 {
+    color: #fff;
+    margin-top: 0;
+}
+
+.cta-section p {
+    color: #e0f2fe;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #fff;
+    color: #0369a1;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.cta-button:hover {
+    background-color: #f0f9ff;
+    transform: translateY(-2px);
+}
+
+/* 3. Trip Cards with Alternating Design */
+.trips-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.trip-card {
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.trip-card:hover {
+    transform: translateY(-4px);
+}
+
+@media (min-width: 768px) {
+    .trip-card {
+        flex-direction: row;
+    }
+    .trip-card:nth-child(even) {
+        flex-direction: row-reverse;
+    }
+    .trip-card img {
+        width: 45%;
+    }
+    .trip-info {
+        width: 55%;
+        padding: 2.5rem;
+    }
+}
+
+.trip-card img {
+    width: 50%;
+    height: 370px;
+    object-fit: cover;
+}
+
+.trip-info {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.trip-info h2 {
+    color: #0f172a;
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1.4rem;
+}
+
+.trip-info p {
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 0.75rem;
+}
+
+/* 4. Modern Trip Table */
+.trips-table-section {
+    max-width: 1000px;
+    margin: 4rem auto 2rem auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.trips-table-section h2 {
+    color: #0f172a;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.trips-table th, .trips-table td {
+    padding: 1.1rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.trips-table th {
+    background-color: #0f172a;
+    color: #fff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+}
+
+.trips-table tr:last-child td {
+    border-bottom: none;
+}
+
+.trips-table tr:hover {
+    background-color: #f8fafc;
+}
